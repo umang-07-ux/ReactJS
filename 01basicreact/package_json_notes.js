@@ -43,6 +43,3 @@ const packageInfo = {
         eject: "react-scripts eject"
     }
 };
-
-// Object ko console mein print karna
-console.log(packageInfo);
